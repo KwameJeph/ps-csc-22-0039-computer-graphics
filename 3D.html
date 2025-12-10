@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Table Scene with Textured Tins</title>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+      <!-- Sky -->
+      <a-sky color="#87CEEB"></a-sky>
+      
+      <!-- Lighting -->
+      <a-light type="directional" position="2 4 1" intensity="1"></a-light>
+      <a-light type="ambient" intensity="0.5"></a-light>
+      
+      <!-- Floor -->
+      <a-plane position="0 0 0" rotation="-90 0 0" width="10" height="10" color="#7BC8A4"></a-plane>
+      
+      <!-- Wall (partially transparent) -->
+      <a-box position="0 1.5 -3" width="6" height="3" depth="0.1" color="#AAA" opacity="0.6"></a-box>
+      
+      <!-- Table top -->
+      <a-box position="0 0.75 0" width="2" height="0.1" depth="1" color="#8B4513"></a-box>
+      
+      <!-- Table legs -->
+      <a-box position="-0.9 0.375 -0.45" width="0.1" height="0.75" depth="0.1" color="#8B4513"></a-box>
+      <a-box position="0.9 0.375 -0.45" width="0.1" height="0.75" depth="0.1" color="#8B4513"></a-box>
+      <a-box position="-0.9 0.375 0.45" width="0.1" height="0.75" depth="0.1" color="#8B4513"></a-box>
+      <a-box position="0.9 0.375 0.45" width="0.1" height="0.75" depth="0.1" color="#8B4513"></a-box>
+      
+      <!-- Chair 1 (left side of table) -->
+<a-entity position="-1.1 0 0" rotation="0 90 0">
+  <!-- Seat -->
+  <a-box position="0 0.4 0" width="0.4" height="0.08" depth="0.4" color="#FF6347"></a-box>
+  <!-- Back -->
+  <a-box position="0 0.7 -0.16" width="0.4" height="0.6" depth="0.08" color="#FF6347"></a-box>
+  <!-- Legs -->
+  <a-box position="-0.18 0.2 -0.18" width="0.04" height="0.4" depth="0.04" color="#8B0000"></a-box>
+  <a-box position="0.18 0.2 -0.18" width="0.04" height="0.4" depth="0.04" color="#8B0000"></a-box>
+  <a-box position="-0.18 0.2 0.18" width="0.04" height="0.4" depth="0.04" color="#8B0000"></a-box>
+  <a-box position="0.18 0.2 0.18" width="0.04" height="0.4" depth="0.04" color="#8B0000"></a-box>
+</a-entity>
+
+<!-- Chair 2 (right side of table) -->
+<a-entity position="1.1 0 0" rotation="0 -90 0">
+  <!-- Seat -->
+  <a-box position="0 0.4 0" width="0.4" height="0.08" depth="0.4" color="#FF6347"></a-box>
+  <!-- Back -->
+  <a-box position="0 0.7 -0.16" width="0.4" height="0.6" depth="0.08" color="#FF6347"></a-box>
+  <!-- Legs -->
+  <a-box position="-0.18 0.2 -0.18" width="0.04" height="0.4" depth="0.04" color="#8B0000"></a-box>
+  <a-box position="0.18 0.2 -0.18" width="0.04" height="0.4" depth="0.04" color="#8B0000"></a-box>
+  <a-box position="-0.18 0.2 0.18" width="0.04" height="0.4" depth="0.04" color="#8B0000"></a-box>
+  <a-box position="0.18 0.2 0.18" width="0.04" height="0.4" depth="0.04" color="#8B0000"></a-box>
+</a-entity>
+
+      
+      <!-- Cups -->
+      <a-cylinder position="-0.4 0.82 0" radius="0.05" height="0.1" color="#FFF"></a-cylinder>
+      <a-cylinder position="0.4 0.82 0" radius="0.05" height="0.1" color="#FFF"></a-cylinder>
+      
+      <!-- Milo tin with image -->
+      <a-cylinder position="-0.2 0.82 -0.2" radius="0.08" height="0.18" rotation="0 0 0"></a-cylinder>
+      </a-cylinder>
+      
+      <!-- Milk tin with image -->
+      <a-cylinder position="0.2 0.82 -0.2" radius="0.08" height="0.18" rotation="0 0 0">
+      </a-cylinder>
+      
+      <!-- Camera -->
+      <a-entity position="0 1.6 4">
+        <a-camera></a-camera>
+      </a-entity>
+      
+    </a-scene>
+  </body>
+</html>
